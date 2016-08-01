@@ -198,10 +198,26 @@
 <pre><code>resource-tag/</code></pre>
 
 参数：
-+ *tag：tagsid
-
++ tag：tagsid
 
 返回：
+<pre><code>[
+    {
+        "id":id,
+        "sid":资源sid,
+        "type":资源type,
+        "desc":资源desc,
+        "userName":资源发布者名,
+        "userAvatar":资源发布者头像,
+        "pubTimeElapsed":资源发布时间描述,
+        "dig":资源被顶数,
+        "bury":资源被踩数,
+        "share":资源被分享数,
+        "post":资源评论数,
+        "favorite":资源被fav数,
+    }
+    ....
+]</code></pre>
 
 
 ## 标签列表接口[rest]
