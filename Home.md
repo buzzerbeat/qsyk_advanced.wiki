@@ -1,8 +1,8 @@
 # API接口说明
 
 ## 注：
-* [rest]表示接口为RESTful风格接口
-* [auth]表示Header需要传Authorization
+* [REST]表示接口为RESTful风格接口
+* [AUTH]表示Header需要传Authorization
 * 带*参数表示可选参数
 
 * 示例：
@@ -10,7 +10,7 @@
 <pre><code>Authorization:Bearer [token]</code></pre>
 
 
-## 用户fav列表[post][auth]
+## 用户fav列表[GET][AUTH]
 
 <pre><code>/favorite</code></pre>
 
@@ -63,16 +63,16 @@
     }
 ]</code></pre>
 
-## 用户like列表[post][auth]
+## 用户like列表[GET][AUTH]
 
 <pre><code>/like</code></pre>
 
 返回：
 <pre><code>数据结构如“用户fav列表”</code></pre>
 
-## 用户喜爱评论接口[post][auth]
+## 用户喜爱评论接口[POST][AUTH]
 
-<pre><code>post/like</code></pre>
+<pre><code>/post/like</code></pre>
 
 参数：
 + sid：post的sid
@@ -83,7 +83,7 @@
     "message":""
 }</code></pre>
 
-## 用户评论接口[post][auth]
+## 用户评论接口[POST][AUTH]
 
 <pre><code>/post/send</code></pre>
 
@@ -110,7 +110,7 @@
     }
 }</code></pre>
 
-## 喜爱资源接口[post][auth]
+## 喜爱资源接口[POST][AUTH]
 
 <pre><code>/resource/like</code></pre>
 
@@ -123,7 +123,7 @@
     "message":""
 }</code></pre>
 
-## 讨厌资源接口[post][auth]
+## 讨厌资源接口[POST][AUTH]
 
 <pre><code>/resource/hate</code></pre>
 
@@ -136,7 +136,7 @@
     "message":""
 }</code></pre>
 
-## fav资源接口[post][auth]
+## fav资源接口[POST][AUTH]
 
 <pre><code>/resource/fav</code></pre>
 
@@ -149,7 +149,7 @@
     "message":""
 }</code></pre>
 
-## 举报资源接口[post][auth]
+## 举报资源接口[POST][AUTH]
 
 <pre><code>/resource/fav</code></pre>
 
@@ -163,7 +163,7 @@
     "message":""
 }</code></pre>
 
-## 资源列表接口[rest]
+## 资源列表接口[REST][GET]
 
 <pre><code>/resource</code></pre>
 
@@ -193,7 +193,7 @@
     },
 ]</code></pre>
 
-## 标签资源列表接口[rest]
+## 标签资源列表接口[GET][REST]
 
 <pre><code>/resource-tag</code></pre>
 
@@ -219,7 +219,7 @@
 ]</code></pre>
 
 
-## 标签列表接口[rest]
+## 标签列表接口[GET][REST]
 
 <pre><code>/tag</code></pre>
 
@@ -241,7 +241,7 @@
     },
 ]</code></pre>
 
-## 标签分组[auth]
+## 标签分组[GET][AUTH]
 
 <pre><code>/tag/group</code></pre>
 
@@ -267,7 +267,7 @@
     ]
 }</code></pre>
 
-## 用户标签[auth]
+## 用户标签[GET][AUTH]
 
 <pre><code>/tag/user-tags</code></pre>
 
@@ -286,7 +286,7 @@
     },
 ]</code></pre>
 
-## 关注标签[auth]
+## 关注标签[POST][AUTH]
 
 <pre><code>/tag/follow</code></pre>
 
@@ -299,7 +299,7 @@
     "message":""
 }</code></pre>
 
-## 取消关注标签[auth]
+## 取消关注标签[POST][AUTH]
 
 <pre><code>/tag/unfollow</code></pre>
 
