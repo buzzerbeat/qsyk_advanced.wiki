@@ -12,7 +12,7 @@
 
 ## 用户fav列表[post][auth]
 
-<pre><code>favorite/</code></pre>
+<pre><code>/favorite</code></pre>
 
 返回：
 <pre><code>[
@@ -65,7 +65,7 @@
 
 ## 用户like列表[post][auth]
 
-<pre><code>like/</code></pre>
+<pre><code>/like</code></pre>
 
 返回：
 <pre><code>数据结构如“用户fav列表”</code></pre>
@@ -85,7 +85,7 @@
 
 ## 用户评论接口[post][auth]
 
-<pre><code>post/send</code></pre>
+<pre><code>/post/send</code></pre>
 
 参数：
 + sid：资源sid
@@ -112,7 +112,7 @@
 
 ## 喜爱资源接口[post][auth]
 
-<pre><code>resource/like</code></pre>
+<pre><code>/resource/like</code></pre>
 
 参数：
 + sid：资源sid
@@ -125,7 +125,7 @@
 
 ## 讨厌资源接口[post][auth]
 
-<pre><code>resource/hate</code></pre>
+<pre><code>/resource/hate</code></pre>
 
 参数：
 + sid：资源sid
@@ -138,7 +138,7 @@
 
 ## fav资源接口[post][auth]
 
-<pre><code>resource/fav</code></pre>
+<pre><code>/resource/fav</code></pre>
 
 参数：
 + sid：资源sid
@@ -151,7 +151,7 @@
 
 ## 举报资源接口[post][auth]
 
-<pre><code>resource/fav</code></pre>
+<pre><code>/resource/fav</code></pre>
 
 参数：
 + sid：资源sid
@@ -165,7 +165,7 @@
 
 ## 资源列表接口[rest]
 
-<pre><code>resource/</code></pre>
+<pre><code>/resource</code></pre>
 
 参数：
 + *type：类型：可选范围0全部,1文本,2图片,3视频,21小视频
@@ -193,9 +193,9 @@
     },
 ]</code></pre>
 
-## 标签资源列表接口[rest]---存在问题
+## 标签资源列表接口[rest]
 
-<pre><code>resource-tag/</code></pre>
+<pre><code>/resource-tag</code></pre>
 
 参数：
 + tag：tagsid
@@ -215,14 +215,13 @@
         "share":资源被分享数,
         "post":资源评论数,
         "favorite":资源被fav数,
-    }
-    ....
+    },
 ]</code></pre>
 
 
 ## 标签列表接口[rest]
 
-<pre><code>tag/</code></pre>
+<pre><code>/tag</code></pre>
 
 参数：
 + *expand：isFocus，focusUsers
@@ -240,12 +239,11 @@
         "logoSid":标签logosid
         "focusCount":关注标签用户数
     },
-    ...
 ]</code></pre>
 
 ## 标签分组[auth]
 
-<pre><code>tag/group</code></pre>
+<pre><code>/tag/group</code></pre>
 
 返回：
 <pre><code>{
@@ -261,19 +259,17 @@
             "logoSid": 标签logoSid,
             "focusCount": 标签关注用户是
         },
-        ...
     ],
     "focus": [ //用户关注标签
         {
             结构同top
         },
-        ...
     ]
 }</code></pre>
 
 ## 用户标签[auth]
 
-<pre><code>tag/user-tags</code></pre>
+<pre><code>/tag/user-tags</code></pre>
 
 返回：
 <pre><code>[
@@ -288,12 +284,11 @@
         "logoSid": 标签logoSid,
         "focusCount": 标签关注用户是
     },
-    ...
 ]</code></pre>
 
 ## 关注标签[auth]
 
-<pre><code>tag/follow</code></pre>
+<pre><code>/tag/follow</code></pre>
 
 参数：
 + tag:标签sid
@@ -306,7 +301,7 @@
 
 ## 取消关注标签[auth]
 
-<pre><code>tag/unfollow</code></pre>
+<pre><code>/tag/unfollow</code></pre>
 
 参数：
 + tag:标签sid
