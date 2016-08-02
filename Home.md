@@ -151,7 +151,7 @@
 
 ## 举报资源接口[POST][AUTH]
 
-<pre><code>/resource/fav</code></pre>
+<pre><code>/resource/report</code></pre>
 
 参数：
 + sid：资源sid
@@ -163,7 +163,7 @@
     "message":""
 }</code></pre>
 
-## 资源列表接口[REST][GET]
+## 资源列表接口[GET][REST]
 
 <pre><code>/resource</code></pre>
 
