@@ -75,7 +75,7 @@
 <pre><code>/post/like</code></pre>
 
 参数：
-+ sid：post的sid
++ sid : post的sid
 
 返回：
 <pre><code>{
@@ -88,9 +88,9 @@
 <pre><code>/post/send</code></pre>
 
 参数：
-+ sid：资源sid
-+ content：评论内容
-+ reply：回复评论sid
++ sid : 资源sid
++ content : 评论内容
++ *reply : 回复评论sid
 
 返回：
 <pre><code>{
@@ -115,7 +115,7 @@
 <pre><code>/resource/like</code></pre>
 
 参数：
-+ sid：资源sid
++ sid : 资源sid
 
 返回：
 <pre><code>{
@@ -128,7 +128,7 @@
 <pre><code>/resource/hate</code></pre>
 
 参数：
-+ sid：资源sid
++ sid : 资源sid
 
 返回：
 <pre><code>{
@@ -141,7 +141,7 @@
 <pre><code>/resource/fav</code></pre>
 
 参数：
-+ sid：资源sid
++ sid : 资源sid
 
 返回：
 <pre><code>{
@@ -154,8 +154,8 @@
 <pre><code>/resource/report</code></pre>
 
 参数：
-+ sid：资源sid
-+ type：举报类型：0广告，1怒骂，2色情，3刷楼
++ sid : 资源sid
++ type : 举报类型：0广告，1怒骂，2色情，3刷楼
 
 返回：
 <pre><code>{
@@ -168,28 +168,28 @@
 <pre><code>/resource</code></pre>
 
 参数：
-+ *type：类型：可选范围0全部,1文本,2图片,3视频,21小视频
-+ *sid：指定资源sid，如pqnZREre1QQ,aAwsokgc840
-+ *expand:hotPosts,posts,godPosts,randomCache,tags
++ *type : 类型：可选范围0全部,1文本,2图片,3视频,21小视频
++ *sid : 指定资源sid，如pqnZREre1QQ,aAwsokgc840
++ *expand : hotPosts,posts,godPosts,randomCache,tags
 
 返回：
 <pre><code>[
     {
-        id: 资源id,
-        sid: 资源sid,
-        type: 资源类型,
-        desc: "描述",
-        userName: 用户名,
-        userAvatar: 用户头像,
-        pubTimeElapsed: 发布时间描述,
-        dig: 顶数,
-        bury: 踩数,
-        share: 分享数,
-        post: 评论数,
-        favorite: fav数,
-        relImage: 关联图片，结构见“用户fav列表接口”,
-        relVideo: 关联视频，结构见“用户fav列表接口”,
-        indexTag: 标签，结构见“用户fav列表接口”
+        "id": 资源id,
+        "sid": 资源sid,
+        "type": 资源类型,
+        "desc": "描述",
+        "userName": 用户名,
+        "userAvatar": 用户头像,
+        "pubTimeElapsed": 发布时间描述,
+        "dig": 顶数,
+        "bury": 踩数,
+        "share": 分享数,
+        "post": 评论数,
+        "favorite": fav数,
+        "relImage": 关联图片，结构见“用户fav列表接口”,
+        "relVideo": 关联视频，结构见“用户fav列表接口”,
+        "indexTag": 标签，结构见“用户fav列表接口”
     },
 ]</code></pre>
 
@@ -198,7 +198,7 @@
 <pre><code>/resource-tag</code></pre>
 
 参数：
-+ tag：tagsid
++ tag : tagsid
 
 返回：
 <pre><code>[
@@ -224,7 +224,7 @@
 <pre><code>/tag</code></pre>
 
 参数：
-+ *expand：isFocus，focusUsers
++ *expand : isFocus，focusUsers
 
 返回：
 <pre><code>[
@@ -291,7 +291,7 @@
 <pre><code>/tag/follow</code></pre>
 
 参数：
-+ tag:标签sid
++ tag : 标签sid
 
 返回：
 <pre><code>{
@@ -304,7 +304,7 @@
 <pre><code>/tag/unfollow</code></pre>
 
 参数：
-+ tag:标签sid
++ tag : 标签sid
 
 返回：
 <pre><code>{
